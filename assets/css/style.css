@@ -59,11 +59,13 @@ body {
     text-decoration: none;
     color: var(--primaryText);
     font-family: var(--secundaryFont);
+    padding: 15px;
 }
 
 .nav-link a:hover {
     background-color: var(--fifthBack);
-    transition: 0.8s ease-in;
+    transition: 0.8s ease;
+    border-bottom: 2px solid var(--primaryBorder);
 }
 
 .button-ranger {
@@ -847,6 +849,11 @@ body {
     text-decoration: none;
     color: var(--secundaryText);
     font-size: 14px;
+}
+
+.social-mediaFooter a:hover{
+    color: var(--primaryText);
+    transition: 0.5s ease;
 }
 
 /*=== MOBILE ===*/
