@@ -2,11 +2,17 @@
 
 function menuOpen() {
     const navResponsive = document.querySelector('.nav-responsive')
+    const background = document.querySelector('.background')
+
+    background.style.display = 'flex'
     navResponsive.style.right = '5px'
 }
 
 function closeMenu() {
     const navResponsive = document.querySelector('.nav-responsive')
+    const background = document.querySelector('.background')
+    
+    background.style.display = 'none'
     navResponsive.style.right = '-300px'
 }
 
@@ -16,21 +22,11 @@ ScrollReveal().reveal('.header, .title-footer', {
    duration: 1000,
    distance: '20%'   
 })
-ScrollReveal().reveal('.logotipo', {
-    delay: 200,
-    interval: 16,
-    reset: true,
-})
 ScrollReveal().reveal('.nav-link, .button-footer', {
     duration: 800,
     origin:'top',
     interval: 200,
     reset: true,
-})
-ScrollReveal().reveal('.button-ranger', {
-    delay: 200,
-    interval: 16,
-    reset: true, 
 })
 
 
@@ -48,14 +44,14 @@ ScrollReveal().reveal('.scheduling, .services, .card-differentiators, .hr, .soci
 })
 
 // About salon
-ScrollReveal().reveal('.img-left1, .img-left2, .contact-content, .socialmediaFooter ', {
+ScrollReveal().reveal('.img-left1, .img-left2, .contact-content, .socialmediaFooter, .nav-responsive ', {
     duration: 800,
     origin:'bottom',
     distance:'10%',
     interval: 200,
     reset: true,
 })
-ScrollReveal().reveal('.img-right1, .img-right2, .about-content, .card-professionals ', {
+ScrollReveal().reveal('.img-right1, .img-right2, .about-content, .card-professionals', {
     duration: 800,
     origin:'top',
     distance:'10%',
