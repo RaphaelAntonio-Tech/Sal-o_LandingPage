@@ -19,6 +19,7 @@
     --secundaryText: #EA2052;
     --terceryText: #000000;
     --fourthText: #ffffff7e;
+    --fifthText: #ea20537b;
 
     /*=== CORES DE BORDA ===*/
     --primaryBorder: #EA2052;
@@ -284,9 +285,11 @@ body {
 .image-presentation img {
     width: 500px;
 }
+
 .hr-presentation {
     margin: 0 7%;
 }
+
 .differentiators {
     display: flex;
     justify-content: center;
@@ -294,11 +297,13 @@ body {
     padding: 50px;
     gap: 100px;
 }
+
 .cards-differentiators {
-    display: flex;  
+    display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
+
 .card-differentiators p {
     display: flex;
     align-items: center;
@@ -341,12 +346,13 @@ body {
     transition: 1s ease-in;
     min-height: 100vh;
 }
+
 /*=== SOBRE O SALÃO ===*/
 .about-container {
     display: flex;
     background-color: var(--primaryBack);
     padding: 0 5%;
-    height: 110vh;
+    height: 150vh;
     flex-direction: column;
     justify-content: center;
     gap: 40px;
@@ -355,7 +361,7 @@ body {
 
 .images-container {
     display: flex;
-    width: 55%;
+    width: 75%;
     gap: 20px;
 }
 
@@ -367,50 +373,55 @@ body {
 }
 
 .img-left1 {
-    width: 166px;
-    height: 294px;
+    width: 160px;
+    height: 251px;
+    border-radius: 14px;
 }
 
 .img-left2 {
-    width: 127px;
-    height: 152px;
+    width: 160px;
+    height: 143px;
+    border-radius: 14px;
 }
 
 .right-img {
     display: flex;
     flex-direction: column;
+    align-items: flex-end;
     gap: 20px;
 }
 
 .img-right1 {
-    width: 168px;
-    height: 252px;
+    width: 160px;
+    height: 150px;
+    border-radius: 14px;
 }
 
 .img-right2 {
-    width: 127px;
-    height: 155px;
-}
-
-.about-container {
-    color: var(--primaryText);
-}
-
-.title-about {
-    padding: 20px 0;
-    text-align: center;
+    width: 160px;
+    height: 237px;
+    border-radius: 14px;
 }
 
 .title-about h1 {
+    color: var(--secundaryText);
     font-family: var(--primaryFont);
     font-weight: var(--regular);
     padding: 20px 0;
-    font-size: 24px;
+    font-size: 36px;
 }
 
 .title-about p {
     font-family: var(--secundaryFont);
+    color: var(--secundaryText);
+    font-weight: var(--bold);
+    font-size: 14px;
+}
+
+.paragraph-about {
+    font-family: var(--secundaryFont);
     color: var(--fourthText);
+    padding: 10px 0;
     font-size: 14px;
 }
 
@@ -421,62 +432,48 @@ body {
 }
 
 .title-mission {
-    padding: 20px 0;
+    padding: 8px 24px;
+    margin: 10px 0;
+    border-left: 2px solid var(--primaryBorder);
 }
 
 .title-mission h1 {
-    font-family: var(--primaryFont);
-    font-size: 24px;
+    font-family: var(--secundaryFont);
+    font-size: 20px;
     font-weight: var(--regular);
+    color: var(--secundaryText);
 }
 
-.hr-mission {
-    border: none;
-    background-color: var(--secundaryBack);
-    padding: 7px;
-    width: 300px;
-
+.title-mission p {
+    color: var(--fifthText);
 }
 
 .title-value-container h1 {
-    display: flex;
-    justify-content: flex-end;
     font-size: 24px;
 }
 
 .title-value {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
     padding-right: 10px;
 }
 
 .title-value h1 {
-    font-family: var(--primaryFont);
+    font-family: var(--secundaryFont);
     font-weight: var(--regular);
+    color: var(--secundaryText);
     font-size: 24px;
+    padding: 26px 0;
 }
 
-.hr-value {
-    border: none;
-    background-color: var(--secundaryBack);
-    padding: 7px;
-    width: 300px;
-
-}
 
 .values-container {
-    display: flex;
-    justify-content: center;
+    display: grid;
     margin: 20px 0;
 }
 
 .values-content {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    width: 500px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
     gap: 20px;
 }
 
@@ -929,7 +926,7 @@ body {
     /*=== PRESENTATION ===*/
     .presentation {
         margin-left: 0;
-        padding: 20px;
+        padding: 50px 20;
     }
 
     .presentation-content {
@@ -966,10 +963,7 @@ body {
         display: flex;
         flex-wrap: wrap;
         gap: 20px;
-    }
-
-    .hr {
-        display: none;
+        padding: 20px;
     }
 
     .card-differentiators p {
@@ -990,41 +984,45 @@ body {
 
     /*=== SOBRE O SALÃO ===*/
     .about-container {
-        padding: 20px;
-        height: 140vh;
+        height: 160vh;
+        flex-direction: column;
     }
 
     .images-container {
-        width: 100%;
-        justify-content: center;
-        align-items: center;
+        display: flex;
+        width: 75%;
+        gap: 20px;
     }
 
-    .img-left1 {
-        width: 86px;
-        height: 152px;
-    }
+   .img-left1 {
+    width: 89px;
+    height: 140px;
+    border-radius: 14px;
+}
 
-    .img-left2 {
-        width: 64px;
-        height: 76px;
-    }
+.img-left2 {
+    width: 89px;
+    height: 80px;
+    border-radius: 14px;
+}
 
-    .img-right1 {
-        width: 64px;
-        height: 79px;
-    }
+.img-right1 {
+    width: 89px;
+    height: 83px;
+    border-radius: 14px;
+}
 
-    .img-right2 {
-        width: 86px;
-        height: 128px;
-    }
+.img-right2 {
+    width: 89px;
+    height: 132px;
+    border-radius: 14px;
+}
 
     .title-about h1 {
         font-size: 32px;
     }
 
-    .title-about p {
+    .paragraph-about {
         font-size: 13px;
     }
 
@@ -1032,34 +1030,35 @@ body {
         font-size: 13px;
     }
 
+
     .title-mission h1 {
         font-size: 20px;
     }
 
-    .hr-mission {
-        padding: 5px;
-    }
 
     .title-value-container h1 {
+        font-size: 32px;
+    }
+
+    .title-value h1 {
         font-size: 20px;
     }
 
+    .values-container {
+        display: grid;
+        margin: 0px 0;
+    }
+
     .values-content {
-        width: 100%;
-    }
-
-    .title-value {
-        padding: 10px 0;
-    }
-
-    .hr-value {
-        padding: 5px;
-        width: 300px;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        gap: 20px;
     }
 
     .value p {
-        font-size: 13px;
+        font-size: 16px;
     }
+
 
     /*==== SERVIÇOS CONTAINER ====*/
     .services-container {
@@ -1209,35 +1208,81 @@ body {
 
     /*=== SOBRE O SALÃO ===*/
     .about-container {
-        padding-left: 5%;
+        height: 160vh;
+        flex-direction: column;
+    }
+
+    .images-container {
+        display: flex;
+        width: 55%;
+        gap: 20px;
     }
 
     .img-left1 {
-        width: 166px;
-        height: 294px;
+        width: 235px;
+        height: 369px;
+        border-radius: 14px;
     }
 
     .img-left2 {
-        width: 127px;
-        height: 152px;
+        width: 235px;
+        height: 208px;
+        border-radius: 14px;
     }
 
     .img-right1 {
-        width: 168px;
-        height: 252px;
+        width: 235px;
+        height: 220px;
+        border-radius: 14px;
     }
 
     .img-right2 {
-        width: 127px;
-        height: 155px;
+        width: 235px;
+        height: 348px;
+        border-radius: 14px;
     }
 
     .title-about h1 {
+        font-size: 48px;
+    }
+
+    .paragraph-about {
+        font-size: 16px;
+    }
+
+    .title-mission-container p {
+        font-size: 16px;
+    }
+
+
+    .title-mission h1 {
+        font-size: 20px;
+    }
+
+
+    .title-value-container h1 {
+
         font-size: 32px;
     }
 
-    .title-value-container h1 {
-        font-size: 24px;
+    .title-value h1 {
+        font-size: 20px;
+    }
+
+    .values-container {
+        display: grid;
+        margin: 0px 0;
+    }
+
+    .values-content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .value p {
+        font-size: 16px;
     }
 
     /*==== SERVIÇOS CONTAINER ====*/
@@ -1383,41 +1428,45 @@ body {
 
     /*=== SOBRE O SALÃO ===*/
     .about-container {
-        height: 130vh;
+        height: 100vh;
+        flex-direction: row;
     }
 
     .images-container {
-        justify-content: center;
-        align-items: center;
-        width: 0%;
-        padding-top: 20px;
+        display: flex;
+        width: 55%;
+        gap: 20px;
     }
 
     .img-left1 {
-        width: 185px;
-        height: 328px;
+        width: 235px;
+        height: 369px;
+        border-radius: 14px;
     }
 
     .img-left2 {
-        width: 156px;
-        height: 187px;
+        width: 235px;
+        height: 208px;
+        border-radius: 14px;
     }
 
     .img-right1 {
-        width: 158px;
-        height: 193px;
+        width: 235px;
+        height: 220px;
+        border-radius: 14px;
     }
 
     .img-right2 {
-        width: 179px;
-        height: 268px;
+        width: 235px;
+        height: 348px;
+        border-radius: 14px;
     }
 
     .title-about h1 {
-        font-size: 40px;
+        font-size: 64px;
     }
 
-    .title-about p {
+    .paragraph-about {
         font-size: 16px;
     }
 
@@ -1425,16 +1474,31 @@ body {
         font-size: 16px;
     }
 
+
     .title-mission h1 {
-        font-size: 32px;
+        font-size: 20px;
     }
+
 
     .title-value-container h1 {
+
         font-size: 32px;
     }
 
-    .title-value {
-        padding-right: 10px;
+    .title-value h1 {
+        font-size: 20px;
+    }
+
+    .values-container {
+        display: grid;
+        margin: 0px 0;
+    }
+
+    .values-content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 20px;
     }
 
     .value p {
@@ -1609,30 +1673,34 @@ body {
     }
 
     .img-left1 {
-        width: 250px;
-        height: 444px;
+        width: 275px;
+        height: 431px;
+        border-radius: 14px;
     }
 
     .img-left2 {
-        width: 220px;
-        height: 263px;
+        width: 275px;
+        height: 246px;
+        border-radius: 14px;
     }
 
     .img-right1 {
-        width: 220px;
-        height: 268px;
+        width: 275px;
+        height: 257px;
+        border-radius: 14px;
     }
 
     .img-right2 {
-        width: 250px;
-        height: 375px;
+        width: 275px;
+        height: 407px;
+        border-radius: 14px;
     }
 
     .title-about h1 {
-        font-size: 40px;
+        font-size: 64px;
     }
 
-    .title-about p {
+    .paragraph-about {
         font-size: 16px;
     }
 
@@ -1642,25 +1710,29 @@ body {
 
 
     .title-mission h1 {
-        font-size: 32px;
+        font-size: 20px;
     }
 
-    .hr-mission {
-        width: 469px;
-    }
 
     .title-value-container h1 {
-        display: flex;
-        justify-content: flex-end;
+
         font-size: 32px;
     }
 
     .title-value h1 {
-        font-size: 32px;
+        font-size: 20px;
     }
 
-    .hr-value {
-        width: 469px;
+    .values-container {
+        display: grid;
+        margin: 0px 0;
+    }
+
+    .values-content {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 20px;
     }
 
     .value p {
