@@ -926,7 +926,7 @@ body {
     /*=== PRESENTATION ===*/
     .presentation {
         margin-left: 0;
-        padding: 50px 20;
+        padding: 50px 20px;
     }
 
     .presentation-content {
