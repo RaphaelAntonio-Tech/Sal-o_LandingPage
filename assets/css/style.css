@@ -165,7 +165,7 @@ body {
     right: -300px;
     z-index: 1000;
     height: 100vh;
-    justify-content: space-around;
+    gap: 50px;
 }
 
 .buttonClose-container {
@@ -495,21 +495,18 @@ body {
 .services-container {
     display: flex;
     justify-content: center;
-    align-items: center;
     background-color: var(--primaryBack);
     height: 180vh;
+    padding: 0 5%;
 }
 
 .services-content {
     display: flex;
-    align-items: center;
     flex-direction: column;
-    justify-content: center;
 }
 
 .title-services {
     display: flex;
-    align-items: center;
     flex-direction: column;
     gap: 20px;
     padding: 20px;
@@ -517,53 +514,55 @@ body {
 
 .title-services h1 {
     font-family: var(--primaryFont);
-    color: var(--primaryText);
+    color: var(--secundaryText);
     font-weight: var(--regular);
     font-size: 32px;
-    text-align: center;
 }
 
-.title-services p {
+.subtitle-services {
+    color: var(--secundaryText);
+    font-family: var(--secundaryFont);
+    font-weight: var(--bold);
+    font-size: 14px;
+}
+.paragraph-service {
     color: var(--fourthText);
     font-family: var(--secundaryFont);
-    font-size: 14px;
 }
 
 .cards-services {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
+    gap: 50px;
 }
 
 .card-service {
     display: flex;
     flex-direction: column;
-    align-items: center;
     gap: 20px;
     width: 500px;
     border: 2px solid var(--primaryBorder);
     padding: 20px;
-    border-radius: 20px;
+    border-radius: 14px;
 }
-
-.icon-card-service {
+.title-cardService {
     color: var(--secundaryText);
+    font-family: var(--secundaryFont);
 }
-
-.icon-card-service svg {
-    width: 54px;
-    height: 54px;
-}
-
 .card-service h1 {
+    display: flex;
+    gap: 10px;
     font-family: var(--primaryFont);
-    color: var(--primaryText);
+    color: var(--secundaryText);
     font-weight: var(--regular);
     font-size: 24px;
 }
-
-.card-service p {
+.card-service h1 svg {
+    width: 35px;
+    height: 35px;
+}
+.content-cardService {
     color: var(--fourthText);
     font-family: var(--secundaryFont);
     font-size: 14px;
@@ -995,26 +994,26 @@ body {
     }
 
    .img-left1 {
-    width: 89px;
-    height: 140px;
+    width: 100px;
+    height: 158px;
     border-radius: 14px;
 }
 
 .img-left2 {
-    width: 89px;
-    height: 80px;
+    width: 100px;
+    height: 90px;
     border-radius: 14px;
 }
 
 .img-right1 {
-    width: 89px;
-    height: 83px;
+    width: 100px;
+    height: 93px;
     border-radius: 14px;
 }
 
 .img-right2 {
-    width: 89px;
-    height: 132px;
+    width: 100px;
+    height: 149px;
     border-radius: 14px;
 }
 
@@ -1746,15 +1745,11 @@ body {
     }
 
     .title-services h1 {
-        font-size: 40px;
+        font-size: 64px;
     }
 
     .title-services p {
         font-size: 16px;
-    }
-
-    .cards-services {
-        width: 1200px;
     }
 
     .card-service h1 {
