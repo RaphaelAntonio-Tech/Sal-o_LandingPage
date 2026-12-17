@@ -13,6 +13,7 @@
     --terceryBack: #030303;
     --fourthBack: #FFFFFF;
     --fifthBack: #ea20537b;
+    --sixthBack: #090808;
 
     /*=== CORES DE TEXTO ===*/
     --primaryText: #ffffff;
@@ -670,8 +671,8 @@ body {
     justify-content: center;
     align-items: center;
     gap: 50px;
-    background-color: var(--secundaryBack);
-    height: 100vh;
+    background-color: var(--sixthBack);
+    height: 160vh;
 }
 
 .location-content {
@@ -680,9 +681,11 @@ body {
     gap: 30px;
 }
 
-.location-content p {
+.subtitle-location {
     font-family: var(--secundaryFont);
     font-size: 14px;
+    color: var(--secundaryText);
+    font-weight: var(--bold);
 }
 
 .title-location {
@@ -692,12 +695,57 @@ body {
 .title-location h1 {
     font-family: var(--primaryFont);
     font-weight: var(--regular);
+    color: var(--secundaryText);
     font-size: 24px;
 }
 
-.title-location p {
+.times-container h1 {
+    color: var(--primaryText);
+    font-family: var(--primaryFont);
+    font-weight: var(--regular);
+    padding: 20px 0;
+}
+
+.times {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.times-card {
+    display: flex;
+    justify-content: space-between;
+}
+
+.business-day {
+    color: var(--fourthText);
     font-family: var(--secundaryFont);
-    font-size: 14px;
+}
+
+.times-bold {
+    color: var(--secundaryText);
+    font-family: var(--secundaryFont);
+    font-weight: var(--semiBold);
+}
+
+.hr-times {
+    color: var(--secundaryBorder);
+}
+
+.paragraph-times {
+    color: var(--fourthText);
+    font-family: var(--secundaryFont);
+    padding: 30px 0;
+}
+
+.button-times {
+    background-color: var(--secundaryBack);
+    padding: 22px 24px;
+    color: var(--primaryText);
+    text-decoration: none;
+    font-family: var(--secundaryFont);
+    margin: 20px 0;
+    border-radius: 8px;
 }
 
 .location-info {
@@ -706,16 +754,59 @@ body {
     gap: 20px;
 }
 
+.content-location h1 {
+    color: var(--primaryText);
+    font-family: var(--primaryFont);
+    font-weight: var(--regular);
+}
+
+.location-iframe {
+    padding: 0 20px;
+}
+
+.content-location p {
+    color: var(--fourthText);
+    font-family: var(--secundaryFont);
+    padding: 15px 0;
+}
+
 .icon-location {
+    padding: 20px 0;
+}
+
+.icon-location p {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-family: var(--secundaryFont);
+    color: var(--fourthText);
+}
+
+.icon-location svg {
     background-color: var(--primaryBack);
     color: var(--secundaryText);
-    padding: 20px;
+    padding: 13px;
     border-radius: 13px;
+    width: 24px;
+    height: 24px;
+}
+
+.location-icon h1 {
+    color: var(--secundaryText);
+    font-weight: var(--bold);
+    font-family: var(--secundaryFont);
+    font-size: 16px;
+    padding: 20px 0;
 }
 
 .location-iframe img {
     border-radius: 12px;
-    width: 550px;
+    width: 374px;
+}
+
+.address {
+    color: var(--fourthText);
+    font-family: var(--secundaryFont);
 }
 
 
@@ -1091,7 +1182,7 @@ body {
     }
 
     .card-service {
-        width: 200px;
+        width: 280px;
     }
 
     .icon-card-service svg {
@@ -1116,20 +1207,37 @@ body {
         font-size: 14px;
     }
 
-    /*=== LOCALIZAÇÃO CONTAINER ===*/
     .professionals-container {
-     height: 370vh;
+        height: 370vh;
     }
+
+    /*=== LOCALIZAÇÃO CONTAINER ===*/
     .location-container {
         padding: 0 5%;
+        height: 220vh;
+    }
+
+    .title-location h1 {
+        font-size: 32px;
     }
 
     .location-content p {
         font-size: 14px;
     }
-
+    .icon-location p {
+        font-size: 14px;
+    }
+    .address {
+        font-size: 14px;
+    }
+    .content-location p {
+        font-size: 14px;
+    }
+    .location-iframe {
+        padding: 0;
+    }
     .location-iframe img {
-        width: 250px;
+        width: 300px;
     }
 
 
@@ -1318,6 +1426,7 @@ body {
     /*=== LOCALIZAÇÃO CONTAINER ===*/
     .location-container {
         padding: 0 5%;
+        height: 160vh;
     }
 
     .location-content p {
@@ -1856,15 +1965,16 @@ body {
     }
 
     .title-location h1 {
-        font-size: 40px;
+        font-size: 64px;
     }
 
-    .title-location p {
+    .subtitle-location {
         font-size: 16px;
     }
 
     .location-iframe img {
         border-radius: 12px;
+        width: 796px;
     }
 
 
