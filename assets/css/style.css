@@ -21,10 +21,12 @@
     --terceryText: #000000;
     --fourthText: #ffffff7e;
     --fifthText: #ea20537b;
+    --sixthText: #00000072;
 
     /*=== CORES DE BORDA ===*/
     --primaryBorder: #EA2052;
     --secundaryBorder: #E3D6D0;
+    --terceryBorder: #0000002e;
 
     /*=== FONTE ===*/
     --primaryFont: "GRANDEURS", serif;
@@ -813,66 +815,74 @@ body {
 /*=== CONTANTO CONTAINER ===*/
 .contact-container {
     display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: column;
+    justify-content: center;
     gap: 50px;
     background-color: var(--primaryBack);
     height: 270vh;
+    padding: 0 5%;
 }
 
 .title-contact {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
     gap: 10px;
     color: var(--primaryText);
 }
-
+.subtitle-contact {
+    color: var(--secundaryText);
+    font-family: var(--secundaryFont);
+    font-size: 14px;
+    font-family: var(--bold);
+}
 .title-contact h1 {
     font-family: var(--primaryFont);
     font-weight: var(--regular);
-    text-align: center;
     font-size: 32px;
 }
 
-.title-contact p {
+.paragraph-contact {
     font-family: var(--secundaryFont);
     font-size: 14px;
 }
 
 .contact-content {
-    display: grid;
-    grid-auto-flow: row;
-    gap: 440px;
-    padding: 0 5%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 590px;
 }
 
 .social-media-container {
-    display: grid;
     height: 5vh;
 }
 
-.socialmedia-cards {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    grid-template-rows: repeat(1, 1fr);
-    gap: 20px;
+.socialmedia-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--secundaryText);
+    font-family: var(--secundaryFont);
+    padding: 20px 0;
 }
-
+.iconCard-socialmedia svg {
+    width: 35px;
+    height: 35px;
+}
+.title-cardmedia p{
+    padding-bottom: 5px;
+    font-size: 14px;
+    color: var(--secundaryText);
+    font-weight: bold;
+}
 .title-cardmedia a {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15px;
-    background-color: var(--secundaryBack);
-    padding: 30px;
     font-family: var(--secundaryFont);
     text-decoration: none;
-    color: var(--terceryText);
-    border: 2px solid var(--primaryBorder);
-    font-size: 14px;
+    font-size: 20px;
+    color: var(--secundaryText);
 }
 
 .title-cardmedia a:hover {
@@ -880,50 +890,75 @@ body {
     color: var(--secundaryText);
     transition: 0.8s ease-in;
 }
-
+.mensage-socialMedia h1 {
+    color: var(--secundaryText);
+    font-family: var(--primaryFont);
+    font-weight: var(--regular);
+    font-size: 34px;
+}
+.mensage-socialMedia p {
+    font-size: 16px;
+    color: var(--fourthText);
+    font-family: var(--secundaryFont);
+}
 .form-container {
-    display: grid;
-    border: 2px solid var(--primaryBorder);
-    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fourthBack);
+    flex-wrap: wrap;
+    width: 270px;
+    padding: 25px;
     border-radius: 20px;
 }
 
 .title-form {
-    text-align: center;
     gap: 10px;
 }
 
 .title-form h1 {
-    color: var(--primaryText);
+    color: var(--terceryText);
     font-family: var(--primaryFont);
     font-weight: var(--regular);
     font-size: 32px;
+    padding-bottom: 10px;
 }
 
 .title-form p {
-    color: var(--primaryText);
+    color: var(--sixthText);
     font-family: var(--secundaryFont);
     font-size: 14px;
+    padding-bottom: 10px;
 }
 
 .cards-form {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(2, 1fr);
+    display: flex;
+    flex-direction: column;
     gap: 20px;
     color: var(--secundaryText);
 }
 
 .card-form {
-    display: grid;
+    display: flex;
+    flex-direction: column;
+    width: 270px;
     color: var(--secundaryText);
 }
-
+.card-forms {
+    display: flex;
+    flex-direction: column; 
+    width: 270px;
+}
+.card-formsM {
+    display: flex;
+    flex-direction: column;
+    width: 270px;
+}
 .form-container label {
-    display: grid;
     font-size: 14px;
     font-family: var(--secundaryFont);
     padding: 10px 0;
+    color: var(--terceryText);
+    font-weight: var(--regular);
 }
 
 .form-container input {
@@ -931,15 +966,41 @@ body {
     border-radius: 8px;
     border: none;
     font-family: var(--secundaryFont);
+    border: 1px solid var(--terceryBorder);
     font-size: 14px;
 }
 
 .form-container select {
     padding: 10px;
     border-radius: 8px;
-    border: none;
+    font-family: var(--secundaryFont);
+    border: 1px solid var(--terceryBorder);
 }
-
+.card-forms p{
+    color: var(--sixthText);
+    font-family: var(--secundaryFont);
+    padding: 10px 0;
+    font-size: 14px;
+}
+.card-formsM p{
+    color: var(--sixthText);
+    font-family: var(--secundaryFont);
+    padding: 10px 0;
+    text-align: center;
+    font-size: 14px;
+}
+.buttons-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.buttons-form input {
+    padding: 19px 65px;
+    background-color: var(--fourthBack);
+    border: 1px solid var(--terceryBorder);
+    font-weight: var(--bold);
+}
 #mensage {
     height: 10vh;
     margin-bottom: 20px;
@@ -1244,34 +1305,30 @@ body {
     /*=== CONTANTO CONTAINER ===*/
     .contact-container {
         padding: 0 5%;
+        height: 330vh;
+    }
+    .title-contact h1 {
+        font-size: 40px;
     }
 
-    .title-contact h1 {
-        font-size: 24px;
+    .title-contact p {
+        font-size: 16px;
     }
 
     .contact-content {
-        gap: 590px;
-    }
-
-    .social-media-container {
-        justify-content: center;
-    }
-
-    .socialmedia-cards {
-        width: 120px;
-    }
-
-    .title-cardmedia a {
-        display: flex;
         flex-direction: column;
-        width: 120px;
     }
 
-    .cards-form {
-        display: grid;
-        grid-template-columns: repeat(1, 1fr);
-        grid-template-rows: repeat(1, 1fr);
+    .socialmedia-card {
+        width: 200px;
+    }
+
+    .title-form h1 {
+        font-size: 40px;
+    }
+
+    .title-form p {
+        font-size: 16px;
     }
 
     .footer {
@@ -1452,18 +1509,37 @@ body {
 
     /*=== CONTANTO CONTAINER ===*/
     .contact-container {
-        height: 150vh;
+        height: 210vh;
     }
 
-    .socialmedia-cards {
-        grid-template-columns: repeat(1, 1fr);
-        grid-template-rows: repeat(1, 1fr);
-        justify-items: center;
+    .title-contact h1 {
+        font-size: 40px;
     }
 
+    .title-contact p {
+        font-size: 16px;
+    }
+
+    .contact-content {
+        flex-direction: column;
+        gap: 440px;
+    }
+
+    .form-container {
+        width: 550px;
+    }
     .socialmedia-card {
-        width: 270px;
+        width: 280px;
     }
+
+    .title-form h1 {
+        font-size: 40px;
+    }
+
+    .title-form p {
+        font-size: 16px;
+    }
+
 
     .footer {
         height: 80vh;
@@ -1699,7 +1775,8 @@ body {
 
     /*=== CONTANTO CONTAINER ===*/
     .contact-container {
-        height: 100vh;
+        height: 210vh;
+        justify-content: center;
     }
 
     .title-contact h1 {
@@ -1711,10 +1788,13 @@ body {
     }
 
     .contact-content {
-        grid-auto-flow: column;
-        gap: 50px;
+        flex-direction: column;
+        gap: 440px;
     }
 
+    .form-container {
+        width: 550px;
+    }
     .socialmedia-card {
         width: 280px;
     }
@@ -1980,7 +2060,7 @@ body {
 
     /*=== CONTANTO CONTAINER ===*/
     .contact-container {
-        height: 100vh;
+        height: 150vh;
     }
 
     .title-contact h1 {
