@@ -17,12 +17,12 @@ function closeMenu() {
 }
 
 // HEADER
-ScrollReveal().reveal('.header, .title-footer', {
+ScrollReveal().reveal('.header, .logotipo-footer, .title-last', {
    origin: 'left',
    duration: 1000,
    distance: '20%'   
 })
-ScrollReveal().reveal('.nav-link, .button-footer', {
+ScrollReveal().reveal('.nav-link, .links-footer, .button-last, .card-form, .card-forms, .title-location, .paragraph-about', {
     duration: 800,
     origin:'top',
     interval: 200,
@@ -31,12 +31,12 @@ ScrollReveal().reveal('.nav-link, .button-footer', {
 
 
 // Presentation
-ScrollReveal().reveal('.title, .subtitle-presentation, .title-about', {
+ScrollReveal().reveal('.title, .subtitle-presentation, .title-about, .title-presentation', {
    origin: 'left',
    duration: 1000,
    distance: '20%'   
 })
-ScrollReveal().reveal('.scheduling, .services, .card-differentiators, .hr, .socialmedia-scroll, .space, .title-value, .hr-value, .value', {
+ScrollReveal().reveal('.scheduling, .services, .card-differentiators, .hr, .socialmedia-scroll, .title-value, .hr-value, .value, ', {
     duration: 800,
     origin:'top',
     interval: 200,
@@ -44,7 +44,7 @@ ScrollReveal().reveal('.scheduling, .services, .card-differentiators, .hr, .soci
 })
 
 // About salon
-ScrollReveal().reveal('.img-left1, .img-left2, .contact-content, .socialmediaFooter, .nav-responsive ', {
+ScrollReveal().reveal('.img-left1, .img-left2, .contact-content, ..form-container, .title-form , .nav-responsive ', {
     duration: 800,
     origin:'bottom',
     distance:'10%',
@@ -60,14 +60,14 @@ ScrollReveal().reveal('.img-right1, .img-right2, .about-content, .card-professio
 })
 
 // serviços container
-ScrollReveal().reveal('.title-services, .title-professionals, .icon-location, .location-iframe, .socialmedia-card',{
+ScrollReveal().reveal('.title-services, .title-professionals, .icon-location, .location-iframe, .socialmedia-card, .mensage-socialMedia, .title-contact, .times-card',{
     duration: 800,
     origin: 'left',
     distance: '10%',
     interval: 200,
     reset: true,
 })
-ScrollReveal().reveal('.card-service, .location-content, .paragraph-iconlocation, .card-form', {
+ScrollReveal().reveal('.card-service, .location-content, .paragraph-iconlocation, .card-form, .image-presentation', {
     duration: 800,
     origin: 'right',
     distance: '10%',
