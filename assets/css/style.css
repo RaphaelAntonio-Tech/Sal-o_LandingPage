@@ -846,7 +846,6 @@ body {
 .contact-content {
     display: flex;
     justify-content: center;
-    align-items: center;
     flex-direction: column;
     gap: 590px;
 }
@@ -1576,6 +1575,7 @@ body {
 
     .contact-content {
         flex-direction: column;
+        align-items: center;
         gap: 440px;
     }
 
