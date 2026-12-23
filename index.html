@@ -19,11 +19,11 @@
             <ul class="nav-list">
                 <li class="nav-link"><a href="#body">Home</a></li>
                 <li class="nav-link"><a href="#presentation">Sobre</a></li>
-                <li class="nav-link"><a href="#">Serviços</a></li>
-                <li class="nav-link"><a href="">Profissionais</a></li>
-                <li class="nav-link"><a href="">Horários</a></li>
-                <li class="nav-link"><a href="">Localização</a></li>
-                <li class="nav-link"><a href="">Contato</a></li>
+                <li class="nav-link"><a href="#services">Serviços</a></li>
+                <li class="nav-link"><a href="#professionals">Profissionais</a></li>
+                <li class="nav-link"><a href="#location">Horários</a></li>
+                <li class="nav-link"><a href="#location">Localização</a></li>
+                <li class="nav-link"><a href="#contact">Contato</a></li>
             </ul>
         </nav>
         <a href="" class="button-ranger"><i data-lucide="calendar-clock"></i>Agendar horário</a>
@@ -49,10 +49,10 @@
             <ul class="nav-list-responsive">
                 <li class="nav-link-responsive"><a href="#body">Home</a></li>
                 <li class="nav-link-responsive"><a href="#aboutSalon">Sobre</a></li>
-                <li class="nav-link-responsive"><a href="#professionals">Serviços</a></li>
-                <li class="nav-link-responsive"><a href="">Profissionais</a></li>
+                <li class="nav-link-responsive"><a href="#services">Serviços</a></li>
+                <li class="nav-link-responsive"><a href="#professionals">Profissionais</a></li>
                 <li class="nav-link-responsive"><a href="#location">Horários</a></li>
-                <li class="nav-link-responsive"><a href="#contact">Localização</a></li>
+                <li class="nav-link-responsive"><a href="#location">Localização</a></li>
                 <li class="nav-link-responsive"><a href="#contact">Contato</a></li>
             </ul>
             <a href="" class="button-ranger"><i data-lucide="calendar-clock"></i>Agendar horário</a>
@@ -209,7 +209,7 @@
         </section>
 
         <!--==== SERVIÇOS CONTAINER ====-->
-        <section class="services-container">
+        <section class="services-container" id="services">
             <article class="services-content">
                 <div class="title-services">
                     <p class="subtitle-services">BELEZA EM CADA DETALHE</p>
@@ -419,7 +419,7 @@
         <section class="contact-container" id="contact">
             <div class="title-contact">
                 <p class="subtitle-contact">UM TEMPO RESERVADO PARA VOCÊ</p>
-                <h1><span class="space">Entre em contato</h1>
+                <h1>Entre em contato</h1>
                 <p class="paragraph-contact">Ficou com alguma dúvida ou quer reservar seu horário? Fale com nossa
                     equipe.</p>
             </div>
@@ -530,7 +530,7 @@
                             </div>
                             <div class="card-form">
                                 <label for="services-des"> Serviço desejado</label>
-                                <select name="services" id="services">
+                                <select name="services" id="servicesform">
                                     <option value="text">Cortes femininos</option>
                                     <option value="text">Cortes masculinos</option>
                                     <option value="text">Cortes infantis</option>
@@ -635,10 +635,10 @@
         </div>
         <div class="footer-right">
             <div class="links-footer">
-                <a href="">Sobre o salão</a>
-                <a href="">Serviços</a>
-                <a href="">Profissionais</a>
-                <a href="">Agendamento</a>
+                <a href="#presentation">Sobre o salão</a>
+                <a href="#services">Serviços</a>
+                <a href="#professionals">Profissionais</a>
+                <a href="##contact">Agendamento</a>
             </div>
         </div>
     </footer>

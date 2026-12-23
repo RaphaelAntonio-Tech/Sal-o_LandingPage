@@ -220,7 +220,7 @@ body {
 /*=== PRESENTATION ===*/
 .presentation {
     display: flex;
-    padding: 20px;
+    padding: 70px 20px;
     flex-direction: column;
     justify-content: space-around;
 }
@@ -230,7 +230,6 @@ body {
     justify-content: center;
     flex-direction: column;
     gap: 60px;
-    height: 70vh;
 }
 
 .title-presentation h1 {
@@ -347,15 +346,13 @@ body {
     display: none;
     background-color: #03030392;
     transition: 1s ease-in;
-    min-height: 100vh;
 }
 
 /*=== SOBRE O SALÃO ===*/
 .about-container {
     display: flex;
     background-color: var(--primaryBack);
-    padding: 0 5%;
-    height: 150vh;
+    padding: 80px 5%;
     flex-direction: column;
     justify-content: center;
     gap: 40px;
@@ -499,8 +496,7 @@ body {
     display: flex;
     justify-content: center;
     background-color: var(--primaryBack);
-    height: 180vh;
-    padding: 0 5%;
+    padding: 80px 5%;
 }
 
 .services-content {
@@ -582,9 +578,8 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 0 5%;
+    padding: 80px 5%;
     background-color: var(--terceryBack);
-    height: 315vh;
 }
 
 .professionals-content {
@@ -672,9 +667,9 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding: 80px 5%;
     gap: 50px;
     background-color: var(--sixthBack);
-    height: 160vh;
 }
 
 .location-content {
@@ -819,38 +814,39 @@ body {
     justify-content: center;
     gap: 50px;
     background-color: var(--primaryBack);
-    height: 270vh;
-    padding: 0 5%;
+    padding: 80px 5%;
 }
 
 .title-contact {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    color: var(--primaryText);
 }
 
 .subtitle-contact {
     color: var(--secundaryText);
     font-family: var(--secundaryFont);
+    font-weight: var(--bold);
     font-size: 14px;
-    font-family: var(--bold);
 }
 
 .title-contact h1 {
     font-family: var(--primaryFont);
     font-weight: var(--regular);
     font-size: 32px;
+    color: var(--primaryText);
 }
 
 .paragraph-contact {
     font-family: var(--secundaryFont);
     font-size: 14px;
+    color: var(--primaryText);
 }
 
 .contact-content {
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-direction: column;
     gap: 590px;
 }
@@ -1036,7 +1032,7 @@ body {
     align-items: center;
     flex-direction: column;
     background-color: var(--secundaryBack);
-    height: 80vh;
+    padding: 80px 5%;
 }
 
 .title-last h1 {
@@ -1076,10 +1072,12 @@ body {
 /*=== FOOTER ===*/
 .footer {
     display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
     justify-content: space-between;
     background-color: var(--primaryBack);
-    height: 248px;
-    padding: 0 5%;
+    padding: 80px 5%;
+    gap: 50px;
 }
 
 .logotipo-footer {
@@ -1192,12 +1190,12 @@ body {
 
     /*=== SOBRE O SALÃO ===*/
     .about-container {
-        height: 160vh;
         flex-direction: column;
     }
 
     .images-container {
         display: flex;
+        justify-content: center;
         width: 75%;
         gap: 20px;
     }
@@ -1270,7 +1268,6 @@ body {
 
     /*==== SERVIÇOS CONTAINER ====*/
     .services-container {
-        height: 280vh;
         flex-direction: column;
     }
 
@@ -1309,10 +1306,6 @@ body {
     }
 
     /*=== LOCALIZAÇÃO CONTAINER ===*/
-    .location-container {
-        padding: 0 5%;
-        height: 220vh;
-    }
 
     .title-location h1 {
         font-size: 32px;
@@ -1344,51 +1337,64 @@ body {
 
 
     /*=== CONTANTO CONTAINER ===*/
-    .contact-container {
-        padding: 0 5%;
-        height: 330vh;
-    }
-
     .title-contact h1 {
-        font-size: 40px;
+        font-size: 32px;
     }
 
     .title-contact p {
-        font-size: 16px;
+        font-size: 14px;
     }
 
     .contact-content {
         flex-direction: column;
     }
 
-    .socialmedia-card {
-        width: 200px;
+    .mensage-socialMedia h1 {
+        padding-top: 20px;
+        font-size: 32px;
+    }
+
+    .mensage-socialMedia p {
+        font-size: 14px;
+    }
+
+    .title-cardmedia p {
+        font-size: 16px;
+    }
+
+    .title-cardmedia a {
+        font-size: 14px;
     }
 
     .title-form h1 {
-        font-size: 40px;
+        font-size: 32px;
     }
 
     .title-form p {
-        font-size: 16px;
+        font-size: 14px;
+    }
+
+    /*=== ÙLTIMA CHAMADA ===*/
+
+    .title-last h1 {
+        font-size: 32px;
     }
 
     /*=== FOOTER ===*/
     .footer {
-        height: 248px;
-        padding: 0 5%;
+        padding: 40px 5%;
     }
 
     .title-logotipoeFooter h1 {
-        font-size: 44px;
+        font-size: 32px;
     }
 
     .title-logotipoeFooter p {
-        font-size: 16px;
+        font-size: 14px;
     }
 
     .links-footer a {
-        font-size: 16px;
+        font-size: 14px;
     }
 }
 
@@ -1445,7 +1451,6 @@ body {
 
     /*=== SOBRE O SALÃO ===*/
     .about-container {
-        height: 160vh;
         flex-direction: column;
     }
 
@@ -1537,10 +1542,6 @@ body {
     }
 
     /*=== LOCALIZAÇÃO CONTAINER ===*/
-    .location-container {
-        padding: 0 5%;
-        height: 160vh;
-    }
 
     .location-content p {
         font-size: 14px;
@@ -1564,9 +1565,6 @@ body {
     }
 
     /*=== CONTANTO CONTAINER ===*/
-    .contact-container {
-        height: 210vh;
-    }
 
     .title-contact h1 {
         font-size: 40px;
@@ -1582,11 +1580,23 @@ body {
     }
 
     .form-container {
-        width: 550px;
+        width: 560px;
+    }
+    .cards-form {
+        flex-wrap: wrap;
+        flex-direction: row;
     }
 
-    .socialmedia-card {
-        width: 280px;
+    .card-forms {
+        width: 560px;
+    }
+
+    .card-formsM {
+        width: 540px;
+    }
+
+    .buttons-form {
+        gap: 25px;
     }
 
     .title-form h1 {
@@ -1600,7 +1610,7 @@ body {
     /*=== FOOTER ===*/
     .footer {
         height: 248px;
-        padding: 0 5%;
+        padding: 40px 5%;
     }
 
     .title-logotipoeFooter h1 {
@@ -1648,7 +1658,7 @@ body {
     /*=== PRESENTATION ===*/
     .presentation {
         display: flex;
-        padding: 20px;
+        padding: 70px 20px;
         gap: 20px;
         justify-content: space-around;
         align-items: center;
@@ -1695,7 +1705,6 @@ body {
 
     /*=== SOBRE O SALÃO ===*/
     .about-container {
-        height: 100vh;
         flex-direction: row;
     }
 
@@ -1790,9 +1799,6 @@ body {
     }
 
     /*=== PROFISSIONAIS CONTAINER === */
-    .professionals-container {
-        height: 182vh;
-    }
 
     .title-professionals h1 {
         font-size: 40px;
@@ -1812,7 +1818,6 @@ body {
 
     /*=== LOCALIZAÇÃO CONTAINER ===*/
     .location-container {
-        padding: 0 5%;
         flex-direction: row;
     }
 
@@ -1841,7 +1846,6 @@ body {
 
     /*=== CONTANTO CONTAINER ===*/
     .contact-container {
-        height: 210vh;
         justify-content: center;
     }
 
@@ -1849,7 +1853,8 @@ body {
         font-size: 40px;
     }
 
-    .title-contact p {
+    .paragraph-contact,
+    .subtitle-contact {
         font-size: 16px;
     }
 
@@ -1862,22 +1867,31 @@ body {
         width: 550px;
     }
 
-    .socialmedia-card {
-        width: 280px;
+    .contact-content {
+        flex-direction: row;
+        gap: 50px;
     }
 
-    .title-form h1 {
-        font-size: 40px;
+    .cards-form {
+        flex-wrap: wrap;
+        flex-direction: row;
     }
 
-    .title-form p {
-        font-size: 16px;
+    .card-forms {
+        width: 560px;
+    }
+
+    .card-formsM {
+        width: 540px;
+    }
+
+    .buttons-form {
+        gap: 25px;
     }
 
     /*=== FOOTER ===*/
     .footer {
-        height: 248px;
-        padding: 0 5%;
+        flex-direction: row;
     }
 
     .title-logotipoeFooter h1 {
@@ -2147,7 +2161,8 @@ body {
         font-size: 64px;
     }
 
-    .title-contact p {
+    .paragraph-contact,
+    .subtitle-contact {
         font-size: 16px;
     }
 
@@ -2204,19 +2219,47 @@ body {
 
     /*=== FOOTER ===*/
     .footer {
+        display: flex;
+        justify-content: space-between;
+        background-color: var(--primaryBack);
         height: 248px;
         padding: 0 5%;
+        flex-direction: row;
+    }
+
+    .logotipo-footer {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        color: var(--primaryText);
+        gap: 20px;
+        font-family: var(--secundaryFont);
     }
 
     .title-logotipoeFooter h1 {
-        font-size: 44px;
+        font-family: var(--primaryFont);
+        font-weight: var(--regular);
     }
 
     .title-logotipoeFooter p {
-        font-size: 16px;
+        font-family: var(--secundaryFont);
+    }
+
+    .footer-right {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .links-footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
     }
 
     .links-footer a {
         font-size: 16px;
     }
+
 }
